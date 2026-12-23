@@ -7,3 +7,4 @@ Cada dica também vira post no meu LinkedIn: https://www.linkedin.com/in/levinat
 ## Índice
 
 1. [Null check em uma linha](01-null-check) com ?. e ??
+2. [Idempotência em retry](02-idempotencia) com chave de idempotência
