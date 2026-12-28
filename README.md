@@ -9,3 +9,4 @@ Cada dica também vira post no meu LinkedIn: https://www.linkedin.com/in/levinat
 1. [Null check em uma linha](01-null-check) com ?. e ??
 2. [Idempotência em retry](02-idempotencia) com chave de idempotência
 3. [Log estruturado com ILogger](03-log-estruturado) com placeholders nomeados
+4. [Timeout com CancellationToken](04-timeout-cancellationtoken) com limite de 5 segundos por chamada
